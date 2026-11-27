@@ -1,0 +1,27 @@
+#compass{
+    display:table;
+    border-spacing: 10px;
+}
+#compass > div{
+    display:table-row;
+    border-spacing: 10px 20px;
+}
+#compass > div > div{
+    display:table-cell;
+    color: red;
+    font-weight: bold;
+    font-size: 25px;
+}
+.diagonal{
+    transform: rotate(-45deg);
+}
+.btn{
+    text-align: center;
+    font-size: 12px;
+    width: 100px;
+}
+#reset{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

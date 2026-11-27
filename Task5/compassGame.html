@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compass Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="game">
+    <h1>Compass Game</h1>
+    <p>The direction Letters on the "compass" are scrambled. Press the arrows to properly
+        the direction letters.
+    </p>
+
+    <div id="compass">
+        <div class="row">
+            <div class="col" id="lSwap"><button class="diagonal">⇄</button></div>
+            <div class="col" id="north"><span></span></div>
+            <div class="col"><span></span></div>
+            
+        </div>
+
+    <div class="row">
+            <div class="col" id="west"><span></span></div>
+            <div class="col" id="mSwap"><button >⇄</button></div>
+            <div class="col" id="east"><span></span></div>
+    </div>
+
+    <div class="row">
+            <div class="col"><span></span></div>
+            <div class="col" id="south"><span></span></div>
+            <div class="col" id="rSwap"><button class="diagonal">⇄</button></div>
+        </div>
+    </div>
+
+    <p>To reset the game, press <em>Restart</em>, enter N,S,E, and W in any order in the boxes below,
+       and then press </em>Update</em>.
+    </p>
+
+    <div id="reset">
+        <button class="btn" id="restart">Restart</button>
+        <div id="inputs">
+        <label for="northInput">Top:</label>
+        <input type="text" id="northInput" size="1">
+        <label for="southInput">Left:</label>
+        <input type="text" id="southInput" size="1">
+        <label for="eastInput">Right:</label>
+        <input type="text" id="eastInput" size="1">
+        <label for="westInput">Bottom:</label>
+        <input type="text" id="westInput" size="1">
+        </div>
+        <button class="btn" id="update">Update</button>
+    </div>
+</body>
+</html>
